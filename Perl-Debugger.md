@@ -53,6 +53,10 @@ IDE attempts to connect to process immediately (if perl acts as host) and stops 
 
 Normal scenario is to start server part (perl process or IDE debugging session) and than start the client part.
 
+### Debugging web page
+
+Related discussions: [here](https://github.com/Camelcade/Perl5-IDEA/issues/2127) and [here](https://github.com/Camelcade/Devel-Camelcadedb/pull/26)
+
 # Implemented features
 
 * Local and remote debugging
