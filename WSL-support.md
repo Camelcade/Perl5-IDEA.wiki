@@ -11,5 +11,4 @@ This action updates local cache files.
 **IMPORTANT**: Project files for execution used directly, via WSL mount points, e.g. `/mnt/c` for `C:\`. Any changes done to the project files inside the 
 WSL in runtime are done to the real host machine files. 
 
-WSL support available with a [separate plugin](https://plugins.jetbrains.com/plugin/11329), available for professional versions of IDEs.
 
