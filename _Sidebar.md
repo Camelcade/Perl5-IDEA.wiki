@@ -32,4 +32,6 @@
   * [Gitter](https://gitter.im/IntelliJ-Plugin-Perl5/Lobby)
   * [Google group](https://groups.google.com/forum/#!forum/camelcade)
   * [JetBrains repo](https://plugins.jetbrains.com/plugin/7796)
-  * [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJCUADZKY5G7E)
+* Support
+  * [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJCUADZKY5G7E)
+  * [Yandex.Money](https://money.yandex.ru/to/41001227135087)
