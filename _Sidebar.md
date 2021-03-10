@@ -29,8 +29,7 @@
   * [Contribution policy](https://github.com/hurricup/Perl5-IDEA/wiki/Contribution-policy)
   * [Release policy](https://github.com/hurricup/Perl5-IDEA/wiki/Release-policy)
   * [Twitter](https://twitter.com/CamelcadeIDE)
-  * [Gitter](https://gitter.im/IntelliJ-Plugin-Perl5/Lobby)
-  * [Google group](https://groups.google.com/forum/#!forum/camelcade)
+  * [Discussions](https://github.com/Camelcade/Perl5-IDEA/discussions)
   * [JetBrains repo](https://plugins.jetbrains.com/plugin/7796)
 * Support
   * [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJCUADZKY5G7E)

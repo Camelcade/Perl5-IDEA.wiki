@@ -27,5 +27,4 @@ At the moment the plugin is developed by myself as a hobby non-commercial projec
 
 # Social media
 - [Twitter](https://twitter.com/CamelcadeIDE)
-- [Gitter](https://gitter.im/IntelliJ-Plugin-Perl5/Lobby)
-- [Google group](https://groups.google.com/forum/#!forum/camelcade)
+- [Discussions](https://github.com/Camelcade/Perl5-IDEA/discussions)
