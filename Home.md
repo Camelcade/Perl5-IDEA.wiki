@@ -19,7 +19,7 @@ The Camelcade plugin turns any of your [JetBrains IDEs](https://www.jetbrains.co
 The purpose of this plugin is to aid writing large and scalable applications with good old Perl using its strict and readable syntax, without any Perl trickery.
 
 # Development state
-At the moment the plugin is developed by myself as a hobby non-commercial project in my free time. Feel free to contribute financially with [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HJCUADZKY5G7E), [Yandex.Money](https://money.yandex.ru/to/41001227135087), or support it in any other way. 
+At the moment the plugin is developed by myself as a hobby non-commercial project in my free time.
 
 # Disclaimers
 - Some features are only available in the commercial IDEs due to code restrictions, however most features are available for free in the community editions.
