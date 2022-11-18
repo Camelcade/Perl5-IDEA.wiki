@@ -30,4 +30,6 @@
   * [Release policy](https://github.com/hurricup/Perl5-IDEA/wiki/Release-policy)
   * [Twitter](https://twitter.com/CamelcadeIDE)
   * [Discussions](https://github.com/Camelcade/Perl5-IDEA/discussions)
-  * [JetBrains repo](https://plugins.jetbrains.com/plugin/7796)
+  * [Stable plugin builds](https://plugins.jetbrains.com/plugin/7796-perl/versions/stable)
+  * [EAP plugin builds](https://plugins.jetbrains.com/plugin/7796-perl/versions/eap)
+  
